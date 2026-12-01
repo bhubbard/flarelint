@@ -247,10 +247,7 @@ impl<'a> RoutesLinter<'a> {
         {
             return true;
         }
-        if include == exclude {
-            return true;
-        }
-        false
+        include == exclude
     }
 
     fn find_line_offset(&self, query: &str) -> SourceLocation {
